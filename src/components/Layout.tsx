@@ -53,8 +53,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         >
           <div className="t-sm">ClimateCheck — climate-aware portfolio review.</div>
           <div className="t-xs muted-2" style={{ maxWidth: 520, textAlign: "right" }}>
-            Educational only. Not investment advice. Emissions estimates use PCAF methodology
-            on sector averages — directionally accurate, not auditor-grade.
+            Educational only. Not investment advice.{" "}
+            <NavLink to="/disclaimer" className="muted-2" style={{ textDecoration: "underline", textUnderlineOffset: 3 }}>
+              Methodology & disclaimer →
+            </NavLink>
           </div>
         </div>
       </footer>
